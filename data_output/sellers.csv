@@ -1,0 +1,91 @@
+seller_id,seller_name,onboarding_date,product_category,city,state,account_status
+SELL001,TechHub Nigeria,2023-09-07,FASHION,PORT HARCOURT,Rivers,Active
+SELL002,FashionVault NG,2023-02-04,food & beverages,PortHarcourt,Rivers,Active
+SELL003,GreenHome Stores,2022-06-29,ELECTRONICS,Lagos ,Lagos,Active
+SELL004,GlowBeauty Shop,2023-08-27,Books and Stationery,Abuja,FCT,Active
+SELL005,SportsPro Nigeria,2023-05-02,Beauty and Personal Care,lagos,Lagos,Active
+SELL006,FoodBasket NG,2023-01-12,Food & Beverages,Lago s,Lagos,Active
+SELL007,BookWorld Nigeria,2022-02-05,Sports & Fitness,ibadan,Oyo,Active
+SELL008,QuickTech NG,2022-11-13,Beauty and Personal Care,Lago s,Lagos,Active
+SELL009,StyleZone Lagos,2022-08-31,BOOKS,Lagos,Lagos,Active
+SELL010,NaturalGlow NG,2022-09-19,beauty & personal care,IBADAN,Oyo,Active
+SELL011,FitLife Nigeria,2023-03-26,Fashon,Lagos,Lagos,Active
+SELL012,FreshFarm NG,2024-04-22,Electronis,Lagos ,Lagos,Active
+SELL013,KidsWorld NG,2022-12-07,Books & Stationery,kano,Kano,Active
+SELL014,HomeEssentials NG,2022-03-09,Sports and Fitness,Kano ,Kano,Active
+SELL015,GadgetKing NG,2022-02-23,books & stationery,Kano ,Kano,Active
+SELL016,TrendyFash,2022-01-04,FASHION,PORT HARCOURT,Rivers,Active
+SELL017,OrganicLife NG,2022-06-11,electronics,Abuja ,FCT,Active
+SELL018,ReadMore NG,2023-04-08,home & garden,PORT HARCOURT,Rivers,Active
+SELL019,ActiveWear NG,2024-04-26,Sports and Fitness,lagos,Lagos,Active
+SELL020,TasteOfNigeria,2022-07-06,Home and Garden, Lagos,Lagos,Active
+SELL021,SmartGadgets NG,2023-07-26,electronics,Lagos,Lagos,Active
+SELL022,UrbanStyle NG,2022-09-26,fashion,Ibadan,Oyo,Active
+SELL023,CleanHome NG,2023-09-07,Beauty & Personal Care,ABUJA,FCT,Active
+SELL024,SportsCentral NG,2022-05-01,SPORTS,Lagos ,Lagos,Suspended
+SELL025,PureBeauty NG,2022-05-02,beauty & personal care,port harcourt,Rivers,Active
+SELL026,HealthyEats NG,2024-03-11,BOOKS,Ibadan ,Oyo,Active
+SELL027,TechStore NG,2022-07-31,Books and Stationery,Lago s,Lagos,Active
+SELL028,FashionHub NG,2022-07-04,beauty & personal care,Kano,Kano,Active
+SELL029,GardenPlus NG,2022-08-30,home & garden,LAGOS,Lagos,Active
+SELL030,WellnessHub NG,2023-04-15,FOOD,abuja,FCT,Active
+SELL031,ElectroMart NG,2023-02-12,FOOD,PortHarcourt,Rivers,Active
+SELL032,ChicStyle NG,2022-03-16,Home & Garden,Kano,Kano,Active
+SELL033,EcoHome NG,2023-04-28,Fashion,Lagos,Lagos,Active
+SELL034,RunFast NG,2023-01-26,SPORTS,Lago s,Lagos,Active
+SELL035,SkincareNG,2022-02-12,Sports and Fitness,lagos,Lagos,Active
+SELL036,NaijaSnacks NG,2023-04-25,HOME & GARDEN,Abuja ,FCT,Active
+SELL037,EduBooks NG,2022-11-17,electronics,Lagos ,Lagos,Suspended
+SELL038,PowerTech NG,2022-10-15,BOOKS,PORT HARCOURT,Rivers,Active
+SELL039,LuxeBeauty NG,2023-09-20,HOME & GARDEN,IBADAN,Oyo,Active
+SELL040,AfricanFoods NG,2022-11-20,Fashon,abuja,FCT,Active
+SELL041,DigiTech NG,2023-10-14,Food & Beverages,abuja,FCT,Active
+SELL042,StreetStyle NG,2022-07-07,FASHION,lagos,Lagos,Suspended
+SELL043,HomePlus NG,2022-04-29,BEAUTY,Kano,Kano,Active
+SELL044,FitnessFirst NG,2023-07-29,FOOD,Abuja,FCT,Active
+SELL045,BeautyBox NG,2022-06-01,Books & Stationery,port harcourt,Rivers,Active
+SELL046,LocalFarm NG,2024-05-04,FASHION,Port-Harcourt,Rivers,Active
+SELL047,LearnMore NG,2022-08-06,Sports & Fitness,Port-Harcourt,Rivers,Active
+SELL048,MaxGadget NG,2023-03-03,fashion,PortHarcourt,Rivers,Active
+SELL049,VogueNG,2022-01-27,Home & Garden,Kano ,Kano,Active
+SELL050,SportsGear NG,2024-05-07,Electronics,Lagos,Lagos,Active
+SELL051,HealthFood NG,2023-11-07,Food and Beverages,Abuja,FCT,Active
+SELL052,TechZone NG,2023-11-03,Electronis,LAGOS,Lagos,Active
+SELL053,ModaNG,2024-03-27,food & beverages,Ibadan,Oyo,Active
+SELL054,GreenSpace NG,2022-11-27,Home & Garden,Port-Harcourt,Rivers,Active
+SELL055,GymPro NG,2022-04-05,beauty & personal care,ibadan,Oyo,Active
+SELL056,SkinGlow NG,2023-02-13,books & stationery,ibadan,Oyo,Active
+SELL057,AgriMart NG,2022-10-19,beauty & personal care,Lagos,Lagos,Active
+SELL058,PageTurner NG,2023-03-19,Books and Stationery,Lago s,Lagos,Active
+SELL059,TechPower NG,2023-11-13,HOME & GARDEN,kano,Kano,Active
+SELL060,AllFashion NG,2023-05-03,BEAUTY,Abuja,FCT,Active
+SELL061,CozyHome NG,2023-01-13,BOOKS,PortHarcourt,Rivers,Active
+SELL062,ActiveLife NG,2022-12-16,sports & fitness,Lago s,Lagos,Active
+SELL063,PureSkin NG,2023-05-23,Fashion,KANO,Kano,Active
+SELL064,Naija Grains,2024-03-31,electronics,abuja,FCT,Active
+SELL065,BrightMinds NG,2024-05-11,Home and Garden,KANO,Kano,Active
+SELL066,GadgetPro NG,2022-03-20,Sports & Fitness,Abuja ,FCT,Active
+SELL067,FreshStyle NG,2023-11-08,Beauty and Personal Care,ABUJA,FCT,Active
+SELL068,EarthHome NG,2024-02-27,Electronics,Lago s,Lagos,Active
+SELL069,SweatZone NG,2024-03-16,Fashon,Kano,Kano,Active
+SELL070,GlowUp NG,2022-11-01,FOOD,Lago s,Lagos,Active
+SELL071,FarmFresh NG,2022-09-29,books & stationery,abuja,FCT,Active
+SELL072,ReadRight NG,2023-09-11,Food & Beverages,Lagos ,Lagos,Active
+SELL073,SmartShop NG,2023-02-09,electronics,Abuja ,FCT,Active
+SELL074,TrendHub NG,2023-11-05,BEAUTY,ABUJA,FCT,Active
+SELL075,LivingPlus NG,2023-01-05,SPORTS,KANO,Kano,Active
+SELL076,SportNation NG,2022-01-15,Fashion,Lago s,Lagos,Active
+SELL077,BeautyNation NG,2022-01-28,books & stationery,ibadan,Oyo,Active
+SELL078,NaijaFoods NG,2024-05-28,food & beverages,Abuja,FCT,Active
+SELL079,ScholarsNG,2022-06-01,Beauty & Personal Care,Lagos,Lagos,Active
+SELL080,UltraTech NG,2024-01-27,Fashon,Lagos ,Lagos,Active
+SELL081,FashionKraft NG,2023-08-23,Beauty and Personal Care, Lagos,Lagos,Active
+SELL082,HomeNest NG,2022-02-22,Beauty & Personal Care,PortHarcourt,Rivers,Active
+SELL083,FitZone NG,2023-05-23,Books and Stationery,Ibadan,Oyo,Active
+SELL084,GlowBar NG,2023-06-10,BEAUTY,abuja,FCT,Active
+SELL085,HarvestPlus NG,2022-01-20,Sports and Fitness,Kano,Kano,Active
+SELL086,KnowledgeHub NG,2023-03-04,Food & Beverages,Lagos ,Lagos,Active
+SELL087,TechBase NG,2022-12-22,FOOD,Kano,Kano,Active
+SELL088,StyleKraft NG,2022-07-16,FOOD,lagos,Lagos,Active
+SELL089,GardenHouse NG,2023-12-03,SPORTS,abuja,FCT,Active
+SELL090,AthleticNG,2023-12-30,FOOD,PORT HARCOURT,Rivers,Active
